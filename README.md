@@ -1,148 +1,224 @@
-> **SECOND PORTFOLIO EDITION:** This package is preconfigured for **https://codewithgulab.github.io/portfolio-v2/** using a NEW public `portfolio-v2` repository. Leave the existing `CodeWithGulab.github.io` repository unchanged. For accurate instructions, read **`DEPLOYMENT_GUIDE.md` first**. Older general hosting examples below may use the root homepage; they are not the deployment instructions for this edition.
+# Gulab Parmar — Developer Portfolio V2
 
-# Gulab Parmar — Developer Portfolio
+A modern, responsive developer portfolio showcasing Gulab Parmar's profile, technical skills, education, projects, certifications, and contact details.
 
-A polished, responsive, **ready-to-deploy portfolio** built using Gulab Parmar's uploaded resume and profile photo.
+**Live Website:** https://codewithgulab.github.io/portfolio-v2/
 
-**No install, no build, no environment variables, no API keys, no backend.** It uses HTML, CSS, and JavaScript. Every visual is CSS/SVG or an asset bundled in this folder.
+**GitHub Repository:** https://github.com/CodeWithGulab/portfolio-v2
 
-## 30-second start
+**Hosting:** GitHub Pages (Free)
 
-1. Unzip `Gulab_Parmar_Second_Portfolio_GitHub_Pages.zip`.
-2. Open `index.html` in Chrome, Edge, Firefox, or Safari.
-3. That's it. All layout and filters work as a normal static page; external profiles and the Google font require an internet connection.
+---
 
-**Windows:** You can also double-click `START_WEBSITE.bat` for a local URL; Python is optional. If you have Python installed, open a terminal here and run:
+## About This Portfolio
+
+This is the second edition (V2) of Gulab Parmar's personal developer portfolio.
+
+The original portfolio remains available at:
+
+https://codewithgulab.github.io/
+
+The new professional portfolio is deployed separately at:
+
+https://codewithgulab.github.io/portfolio-v2/
+
+Both websites use separate GitHub repositories. The original portfolio repository remains unchanged.
+
+## Features
+
+- Modern and professional dark-themed design.
+- Light and dark mode toggle.
+- Fully responsive desktop, tablet, and mobile layouts.
+- Smooth animations and hover effects.
+- Animated skills marquee.
+- Responsive mobile navigation.
+- Active section highlighting.
+- Interactive project gallery.
+- Project filters: All, Web, Prototypes, and Learning Builds.
+- Profile photo and downloadable resume.
+- GitHub and LinkedIn profile links.
+- Functional email and contact links.
+- Copy email functionality.
+- SEO-friendly page title and meta description.
+- Open Graph and Twitter social-sharing metadata.
+- Structured data (JSON-LD).
+- XML sitemap for search engines.
+- Custom favicon and social preview image.
+- Keyboard accessibility and reduced-motion support.
+
+## Technology Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- SVG
+- Git and GitHub
+- GitHub Pages
+
+No backend, database, API keys, Node.js packages, or build process are required.
+
+## Project Structure
+
+```text
+portfolio-v2/
+│
+├── index.html
+├── .nojekyll
+├── README.md
+├── sitemap.xml
+│
+└── assets/
+    ├── styles.css
+    ├── script.js
+    ├── gulab-profile.webp
+    ├── Gulab_Parmar_Resume.pdf
+    ├── social-preview.jpg
+    ├── favicon.svg
+    └── apple-touch-icon.png
+```
+
+## Run Locally
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+Alternatively, run a local server:
 
 ```bash
 python -m http.server 5500
 ```
 
-Then visit **http://localhost:5500**. On Windows, `py -m http.server 5500` also works.
+Open:
 
-## Deploy as a SECOND GitHub Pages portfolio (without changing your old site)
+http://localhost:5500/
 
-1. Create a new public repository named **`portfolio-v2`** under `CodeWithGulab`: https://github.com/new .
-2. Upload **everything inside this `portfolio-v2/` folder** directly into the new repository root (not the ZIP or an extra nested folder).
-3. In the **new** repository select **Settings → Pages → Deploy from a branch → main → /(root) → Save**.
-4. After publication, open **https://codewithgulab.github.io/portfolio-v2/**.
-5. Leave `CodeWithGulab.github.io` unchanged; that is your **old** website.
+## Deployment — GitHub Pages
 
-See **`DEPLOYMENT_GUIDE.md`** for detailed steps. Relative asset paths and absolute SEO URLs are already configured for the new subpath.
+This portfolio is hosted using GitHub Pages.
 
-### Upload from Git (alternative)
+### Deployment Steps
 
-In a terminal inside the `portfolio-v2` folder:
+1. Create a public GitHub repository named `portfolio-v2`.
+2. Upload all project files directly into the repository root.
+3. Open repository Settings.
+4. Select Pages.
+5. Under Build and Deployment, select Deploy from a branch.
+6. Select branch `main`.
+7. Select folder `/(root)`.
+8. Click Save.
+9. Wait for GitHub Pages to publish the website.
 
-```bash
-git init
-git add .
-git commit -m "Launch Gulab portfolio"
-git branch -M main
-git remote add origin https://github.com/CodeWithGulab/portfolio-v2.git
-git push -u origin main
-```
+### Live Website
 
-Only use these commands with an empty **new** repository. If it already contains commits, do not force push; update it carefully instead.
+https://codewithgulab.github.io/portfolio-v2/
 
-## Deploy to Netlify — easiest drag and drop
+**Important:** Do not modify or delete the original `CodeWithGulab.github.io` repository. It hosts the first portfolio.
 
-1. Visit https://app.netlify.com/drop and sign in.
-2. Drag the **unzipped portfolio folder** onto the deployment area.
-3. Netlify publishes the site. Open the assigned public URL.
-4. Optionally connect your domain and customize the site name in Netlify.
+## SEO and Google Search Indexing
 
-`netlify.toml` is already included. **No build command is required.**
+The portfolio includes SEO configurations to help search engines discover and understand the website.
 
-## Deploy to Vercel
+### SEO Features
 
-1. Create a GitHub repository containing these files.
-2. On https://vercel.com/new import that repository.
-3. Select **Other** (static website) if prompted, leave Build Command **blank**, and use the repository root as the output directory (`.`) where that option is required.
-4. Deploy. The included `vercel.json` provides basic security headers.
+- SEO-friendly title and description.
+- Canonical URL.
+- XML sitemap.
+- Robots.txt configuration (where provided by the hosting platform).
+- Open Graph metadata.
+- Twitter Card metadata.
+- Structured Person data.
+- Mobile-friendly responsive design.
 
-No Node.js packages are needed for production.
+### Google Search Console
 
-## Site features
+Website URL:
 
-- Custom dark visual design, plus working light/dark toggle saved on your device.
-- Responsive desktop, tablet and phone layouts.
-- Mobile menu and section highlighting.
-- Animated entrance effects, moving skill marquee, hover effects, reading-progress indicator and cursor glow.
-- Project gallery with working `All`, `Web`, `Prototypes`, and `Learning builds` filters.
-- Verified public Tic-Tac-Toe **live demo** and GitHub source link.
-- GitHub repository for Stone Paper Scissors, clearly labelled as a **fork**.
-- Functional email/contact links and copy-email button; **no fake contact form**.
-- Resume PDF download and your supplied black-and-white profile photo.
-- SEO metadata, social-share preview image, favicon, JSON-LD profile details, semantic sections, keyboard focus styles and reduced-motion support.
-- No third-party animation frameworks or tracking scripts.
+https://codewithgulab.github.io/portfolio-v2/
 
-## File structure
+Sitemap URL:
 
-```text
-portfolio-v2/
-├── index.html                         # Entire website structure and content
-├── assets/
-│   ├── styles.css                     # Responsive styles and animation
-│   ├── script.js                      # Filters, theme, menu, copy email etc.
-│   ├── gulab-profile.webp             # Optimized supplied portrait
-│   ├── Gulab_Parmar_Resume.pdf        # Original resume, downloadable
-│   ├── social-preview.jpg             # Social share preview graphic
-│   ├── favicon.svg
-│   └── apple-touch-icon.png
-├── .nojekyll                          # GitHub Pages compatibility
-├── netlify.toml                       # Netlify deployment settings
-├── vercel.json                        # Vercel deployment settings
-├── sitemap.xml
-├── START_WEBSITE.bat                  # Optional Windows launch helper
-├── DEPLOYMENT_GUIDE.md                # Extra setup and editing instructions
-├── LINK_VERIFICATION.md               # Verified and unverified external links
-├── TEST_RESULTS.md                    # Test results and limitations
-├── tests/
-│   ├── validate_site.py               # Offline automated validation
-│   └── test_portfolio.py              # Optional Playwright browser tests
-└── README.md
-```
+https://codewithgulab.github.io/portfolio-v2/sitemap.xml
 
-## Editing your details
+To submit the website:
 
-- **Bio / skill / education / project text:** Edit `index.html`.
-- **GitHub / LinkedIn / email:** Replace their links or addresses in `index.html` (and email in `assets/script.js` for the copy button).
-- **Photo:** Replace `assets/gulab-profile.webp` with another optimized image using the same filename.
-- **Resume:** Replace `assets/Gulab_Parmar_Resume.pdf` using the same filename.
-- **Accent color:** Search `--accent:` in `assets/styles.css` and adjust the dark/light values.
-- **Projects:** Edit project cards in `<section id="work">`, update their `data-category` attribute for the filters.
-- **Share preview:** Replace `assets/social-preview.jpg`. For the best social sharing on a custom domain, update the existing **absolute HTTPS** `og:image` and `twitter:image` URLs if you change the deployment hostname.
+1. Open Google Search Console.
+2. Add or select the website property.
+3. Open the Sitemaps section.
+4. Submit `sitemap.xml`.
+5. Open URL Inspection.
+6. Enter the homepage URL.
+7. Test the live URL and request indexing.
 
-## Important factual notes
+Google indexing and ranking are controlled by Google and are not guaranteed immediately.
 
-- All background details are based on the uploaded one-page resume, including **B.Tech 5th semester**, **diploma CGPA 9.11**, university, technologies, certifications and named projects. Update semester as your education progresses.
-- The **Stone Paper Scissors** public repository is a fork of another GitHub user; the portfolio discloses this and does not claim its original code is fully yours.
-- GanPaT Guru, Mahee Tour & Travels and CampusPresence have no confirmed public demo/repository URLs in the resume or verified public GitHub profile. Their cards use a real email request action instead of pointing to invented links.
-- The **LinkedIn** address is taken from the resume. LinkedIn restricts some automated verification; sign in and confirm it opens your intended profile before sharing publicly.
-- The site is **not hosted** until you complete one of the deployment options above.
+## Google Analytics and Visitor Tracking
 
-## Automated checks
+Google Analytics 4 can be integrated to monitor:
 
-To run offline structure, syntax, and asset checks:
+- Website visitors.
+- Page views.
+- Realtime visitors.
+- Visitor locations (approximate).
+- Traffic sources.
+- Device categories.
+- Popular pages.
 
-```bash
-python tests/validate_site.py
-node --check assets/script.js
-```
+Microsoft Clarity can also be integrated for:
 
-Playwright browser smoke tests are also included for environments with a normal Chromium installation and Playwright Python package:
+- Heatmaps.
+- Click tracking.
+- Scroll activity.
+- Session recordings.
 
-```bash
-python tests/test_portfolio.py
-```
+Both services offer free plans. Add their tracking codes only after configuring the relevant privacy and consent requirements.
 
-For an HTTP test, start `python -m http.server 8765` first. If Chromium blocks local URL navigation, the test falls back to embedded HTML/CSS/JavaScript rendering. After deployment, manually verify GitHub, LinkedIn, email, and mobile behavior with your own browser.
+## Updating Portfolio Content
 
-## License / attribution
+- Edit `index.html` to update personal details, projects, education, skills, and contact information.
+- Replace `assets/gulab-profile.webp` to update the profile photo.
+- Replace `assets/Gulab_Parmar_Resume.pdf` to update the resume.
+- Edit `assets/styles.css` to customize colors, animations, and layouts.
+- Edit `assets/script.js` to modify interactive functionality.
+- Replace `assets/social-preview.jpg` to update the social-sharing preview.
 
-Portfolio created specifically for Gulab Parmar. Your original uploaded photo and resume are included for your own deployment. The Stone Paper Scissors repository is linked with proper fork disclosure.
+Keep the existing filenames and folder paths unless you also update their references in the website code.
 
-## Google indexing / SEO
+## Important Project Information
 
-This package adds a project-site sitemap, canonical URL, absolute social-preview URLs, and Google Search Console instructions: see `GOOGLE_SEARCH_CONSOLE_GUIDE_HINDI.md`. **Project homepage is `https://codewithgulab.github.io/portfolio-v2/`; update absolute URLs if you rename the repository.**
+- Portfolio information is based on Gulab Parmar's supplied resume.
+- The Stone Paper Scissors public repository is identified as a fork.
+- Projects without verified public demo or repository links use contact actions rather than invented URLs.
+- LinkedIn and other external profile links should be checked before sharing the website with recruiters.
+- Educational details should be updated as academic progress continues.
+
+## Testing and Compatibility
+
+The website is designed for:
+
+- Google Chrome
+- Microsoft Edge
+- Mozilla Firefox
+- Safari
+
+Responsive layouts support desktop, tablet, and mobile devices.
+
+The portfolio uses static HTML, CSS, and JavaScript and does not require a backend server.
+
+## License and Attribution
+
+This portfolio was created specifically for Gulab Parmar using the resume and profile photo supplied for the project.
+
+Third-party repositories and project links retain their respective ownership and attribution.
+
+---
+
+**Developed by Gulab Parmar**
+
+Computer Engineering Student | Java Developer | Web Developer
+
+GitHub: https://github.com/CodeWithGulab
+
+LinkedIn: https://linkedin.com/in/gulab-parmar/
+
+Portfolio V2: https://codewithgulab.github.io/portfolio-v2/
